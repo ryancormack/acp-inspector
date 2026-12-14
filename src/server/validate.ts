@@ -51,11 +51,14 @@ const PARAMS_DEF: Record<string, string> = {
   [AGENT_METHODS.session_cancel]: 'CancelNotification',
   [AGENT_METHODS.session_set_mode]: 'SetSessionModeRequest',
   [AGENT_METHODS.session_set_config_option]: 'SetSessionConfigOptionRequest',
+  [AGENT_METHODS.session_options]: 'SessionOptionsRequest',
   [AGENT_METHODS.session_archive]: 'ArchiveSessionRequest',
   [AGENT_METHODS.session_unarchive]: 'UnarchiveSessionRequest',
   [AGENT_METHODS.session_status]: 'SessionStatusRequest',
   [AGENT_METHODS.session_set_title]: 'SetSessionTitleRequest',
   [AGENT_METHODS.auth_status]: 'AuthStatusRequest',
+  [AGENT_METHODS.session_rewind]: 'RewindSessionRequest',
+  [AGENT_METHODS.quota_status]: 'QuotaStatusRequest',
 
   // agent -> client
   [CLIENT_METHODS.session_update]: 'SessionNotification',
@@ -70,6 +73,7 @@ const PARAMS_DEF: Record<string, string> = {
   [CLIENT_METHODS.elicitation_create]: 'CreateElicitationRequest',
   [CLIENT_METHODS.elicitation_complete]: 'CompleteElicitationNotification',
   [CLIENT_METHODS.auth_status_update]: 'AuthStatusUpdateNotification',
+  [CLIENT_METHODS.quota_status_update]: 'QuotaStatusUpdateNotification',
 
   // both directions
   [PROTOCOL_METHODS.cancel_request]: 'CancelRequestNotification',
