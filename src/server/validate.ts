@@ -57,7 +57,6 @@ const PARAMS_DEF: Record<string, string> = {
   [AGENT_METHODS.session_status]: 'SessionStatusRequest',
   [AGENT_METHODS.session_set_title]: 'SetSessionTitleRequest',
   [AGENT_METHODS.auth_status]: 'AuthStatusRequest',
-  [AGENT_METHODS.session_rewind]: 'RewindSessionRequest',
   [AGENT_METHODS.quota_status]: 'QuotaStatusRequest',
 
   // agent -> client
